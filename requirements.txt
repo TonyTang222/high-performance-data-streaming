@@ -1,0 +1,13 @@
+# High-Performance Data Streaming - Python Dependencies
+
+# Core Kafka Client (C-based, high performance)
+confluent-kafka==2.3.0
+
+# Spark for stream processing
+pyspark==3.5.0
+
+# Configuration management
+python-dotenv==1.0.0
+
+# Kafka admin client (for topic management)
+kafka-python==2.0.2
